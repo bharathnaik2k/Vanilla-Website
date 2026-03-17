@@ -1,178 +1,3 @@
-<!-- <!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prakyath Dental & Orthodontic Center</title>
-  <meta name="description"
-    content="Carte Dental Clinic offers comprehensive dental care including general dentistry, cosmetic treatments, orthodontics, and emergency services. Book your appointment today."> -->
-  <!-- <link rel="icon" type="image/png" href="favicon.png"> -->
-  <!-- <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="shortcut icon" href="favicon.png">
-  <link rel="stylesheet" href="/styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-    rel="stylesheet">
-</head>
-
-<body>
-  <div id="header-container"></div>
-
-  <main>
-    <div id="hero-container"></div>
-
-    <div id="services-container"></div>
-
-    <div id="about-container"></div>
-
-    <div id="team-container"></div>
-
-    <div id="appointment-container"></div>
-
-    <div id="map-container"></div>
-
-    <div id="gallery-container"></div>
-
-    <div id="testimonials-container"></div> -->
-
-    <!-- Appointment Section -->
-    <!-- <section class="appointment" id="appointment">
-      <div class="container appointment__container">
-        <div class="appointment__info">
-          <p class="section-label">Get Started</p>
-          <h2 class="section-title">Book Your Appointment</h2>
-          <p class="appointment__text">Ready to take the first step toward a healthier smile? Fill out the form and our team will get back to you within 24 hours to confirm your appointment.</p>
-          <div class="appointment__details">
-            <div class="appointment__detail">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M3 5C3 3.9 3.9 3 5 3H19C20.1 3 21 3.9 21 5V19C21 20.1 20.1 21 19 21H5C3.9 21 3 20.1 3 19V5Z" stroke="#0E7C7B" stroke-width="2"/>
-                <path d="M3 9H21M8 3V7M16 3V7" stroke="#0E7C7B" stroke-width="2" stroke-linecap="round"/>
-              </svg>
-              <div>
-                <h4>Working Hours</h4>
-                <p>Mon - Fri: 8:00 AM - 7:00 PM<br>Saturday: 9:00 AM - 5:00 PM<br>Sunday: Closed</p>
-              </div>
-            </div>
-            <div class="appointment__detail">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M22 16.9V19.9C22 20.5 21.5 21 20.9 21C10.5 21 2 12.5 2 2.1C2 1.5 2.5 1 3.1 1H6.1C6.6 1 7 1.4 7.1 1.9C7.4 3.5 8 5 8.7 6.3C8.9 6.7 8.8 7.2 8.5 7.5L6.6 9.4C8.4 13 11 15.6 14.6 17.4L16.5 15.5C16.8 15.2 17.3 15.1 17.7 15.3C19 16 20.5 16.6 22.1 16.9C22.5 17 22.9 17.4 22.9 17.9L22 16.9Z" stroke="#0E7C7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <div>
-                <h4>Phone</h4>
-                <p>(555) 123-4567</p>
-              </div>
-            </div>
-            <div class="appointment__detail">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M12 2C8 2 5 5 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5 16 2 12 2Z" stroke="#0E7C7B" stroke-width="2"/>
-                <circle cx="12" cy="9" r="3" stroke="#0E7C7B" stroke-width="2"/>
-              </svg>
-              <div>
-                <h4>Location</h4>
-                <p>123 Smile Avenue, Suite 200<br>Downtown Medical District</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="appointment__form-wrapper">
-          <form class="appointment__form" id="appointmentForm" name="appointment" method="POST" data-netlify="true">
-            <input type="hidden" name="form-name" value="appointment">
-            <div class="form-group">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" placeholder="John Doe" required>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="john@example.com" required>
-              </div>
-              <div class="form-group">
-                <label for="phone">Phone</label>
-                <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="service">Service</label>
-                <select id="service" name="service" required>
-                  <option value="" disabled selected>Select a service</option>
-                  <option value="general">General Checkup</option>
-                  <option value="cleaning">Teeth Cleaning</option>
-                  <option value="whitening">Teeth Whitening</option>
-                  <option value="orthodontics">Orthodontics</option>
-                  <option value="implants">Dental Implants</option>
-                  <option value="pediatric">Pediatric Dentistry</option>
-                  <option value="emergency">Emergency Care</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="date">Preferred Date</label>
-                <input type="date" id="date" name="date" required>
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="message">Additional Notes</label>
-              <textarea id="message" name="message" rows="4" placeholder="Tell us about your dental concerns..."></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary btn--full">Request Appointment</button>
-          </form>
-        </div>
-      </div>
-    </section> -->
-
-    <!-- <div id="contact-container"></div>
-  </main>
-
-  <div id="footer-container"></div>
-
-  
-  <script>
-    async function loadComponents() {
-      const components = [
-        { id: 'header-container', url: 'components/header.html' },
-        { id: 'hero-container', url: 'components/hero.html' },
-        { id: 'services-container', url: 'components/services.html' },
-        { id: 'about-container', url: 'components/about.html' },
-        { id: 'team-container', url: 'components/team.html' },
-        { id: 'appointment-container', url: 'components/appointment.html' },
-        { id: 'map-container', url: 'components/map.html' },
-        { id: 'gallery-container', url: 'components/gallery.html' },
-        { id: 'testimonials-container', url: 'components/testimonials.html' },
-        { id: 'contact-container', url: 'components/contact.html' },
-        { id: 'footer-container', url: 'components/footer.html' }
-      ];
-
-      for (const comp of components) {
-        try {
-            const response = await fetch(comp.url);
-            if (response.ok) {
-                const html = await response.text();
-                const el = document.getElementById(comp.id);
-                if (el) el.innerHTML = html;
-            }
-        } catch (e) {
-            console.error('Error loading ' + comp.url, e);
-        }
-      } -->
-      
-      // Load main.js after components have been injected
-//       const script = document.createElement('script');
-//       script.src = 'main.js';
-//       document.body.appendChild(script);
-//     }
-
-//     loadComponents();
-//   </script>
-
-// </body>
-
-// </html>
-
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -609,25 +434,21 @@
           <div class="map-info">
             <h3>Prakyath Dental and Orthodontic Centre</h3>
             <p class="map-info__address">
-              <!-- Hebri Main Road <br>
-                  Udupi District <br>
-                  Karnataka, India -->
               Shriya Tower, 1st Floor, <br>
               Kundapura Main Rd, opp. <br>
               Old Bus Stand, Kundapura, <br>
               Karnataka - 576201
             </p>
-            <!-- <div class="map-info__contact">
-                  <div class="map-info__icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                      <path
-                        d="M22 16.9V19.9C22 20.5 21.5 21 20.9 21C10.5 21 2 12.5 2 2.1C2 1.5 2.5 1 3.1 1H6.1C6.6 1 7 1.4 7.1 1.9C7.4 3.5 8 5 8.7 6.3C8.9 6.7 8.8 7.2 8.5 7.5L6.6 9.4C8.4 13 11 15.6 14.6 17.4L16.5 15.5C16.8 15.2 17.3 15.1 17.7 15.3C19 16 20.5 16.6 22.1 16.9C22.5 17 22.9 17.4 22.9 17.9L22 16.9Z"
-                        stroke="#0E7C7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                    </svg>
-                  </div>
-                  <p class="map-info__phone">+91 90712 08194</p>
-                </div> -->
-            <!-- <a href="https://www.google.com/maps/dir/13.6198784,74.7035123/Prakyath+Dental+%26+Orthodontic+Centre,+1st+Floor,+Shriya+Tower,+Kundapura+Main+Rd,+opp.+Old+Bus+Stand,+Kundapura,+Karnataka+576201/@13.6236112,74.6934271,3223m/data=!3m2!1e3!5s0x3bbc8e0861e1f781:0x7e97b1d313c7d008!4m8!4m7!1m0!1m5!1m1!1s0x3bbc8fddadf26e55:0x7251b632ccdeffc8!2m2!1d74.6898315!2d13.6310585?entry=ttu&g_ep=EgoyMDI2MDMwNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn--primary">Open in Google Map</a> -->
+            <div class="map-info__contact">
+              <div class="map-info__icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M22 16.9V19.9C22 20.5 21.5 21 20.9 21C10.5 21 2 12.5 2 2.1C2 1.5 2.5 1 3.1 1H6.1C6.6 1 7 1.4 7.1 1.9C7.4 3.5 8 5 8.7 6.3C8.9 6.7 8.8 7.2 8.5 7.5L6.6 9.4C8.4 13 11 15.6 14.6 17.4L16.5 15.5C16.8 15.2 17.3 15.1 17.7 15.3C19 16 20.5 16.6 22.1 16.9C22.5 17 22.9 17.4 22.9 17.9L22 16.9Z"
+                    stroke="#0E7C7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <p class="map-info__phone">+91 97407 89474</p>
+            </div>
             <a href="https://www.google.com/maps/dir/?api=1&destination=13.6310585,74.6898315" target="_blank"
               class="btn btn--primary">
               Open in Google Map

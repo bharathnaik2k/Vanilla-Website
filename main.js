@@ -82,7 +82,26 @@ document.addEventListener('DOMContentLoaded', function () {
 
 window.addEventListener('scroll', revealOnScroll, { passive: true });
 
-// Form handling has been moved to a global listener.
+// ===== Form handling =====
+var form = document.getElementById('appointmentForm');
+if (form) {
+  // Set minimum date to today
+  var dateInput = document.getElementById('date');
+  if (dateInput) {
+    var today = new Date().toISOString().split('T')[0];
+    dateInput.setAttribute('min', today);
+  }
+
+  form.addEventListener('submit', function (e) {
+    // Netlify handles the form submission via data-netlify attribute
+    // This provides a simple success feedback
+    var submitBtn = form.querySelector('button[type="submit"]');
+    if (submitBtn) {
+      submitBtn.textContent = 'Sending...';
+      submitBtn.disabled = true;
+    }
+  });
+}
 
 // ===== Smooth scroll for Safari =====
 document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
@@ -102,31 +121,4 @@ document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
       });
     }
   });
-});
-
-// Since components are loaded asynchronously, we need to defer adding
-// the event listener until the form actually exists in the DOM.
-// We can use a MutationObserver or a timeout, but since we have control of the load,
-// we'll attach it globally and use event delegation, or just wait for it to be added.
-document.addEventListener("submit", function (e) {
-  if (e.target && e.target.id === "appointmentForm") {
-    e.preventDefault();
-
-    let name = document.getElementById("name").value;
-    let phone = document.getElementById("phone").value;
-    let service = document.getElementById("service").value;
-    let date = document.getElementById("date").value;
-
-    let message =
-      `New Appointment Request:
-Name: ${name}
-Phone: ${phone}
-Service: ${service}
-Date: ${date}`;
-
-    let whatsappURL =
-      "https://wa.me/+919071208194?text=" + encodeURIComponent(message);
-
-    window.open(whatsappURL, "_blank");
-  }
 });
