@@ -696,6 +696,16 @@ h6 {
   gap: 20px;
 }
 
+.appointment__actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.appointment__actions .btn {
+  flex: 1;
+}
+
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -751,6 +761,77 @@ h6 {
   background-repeat: no-repeat;
   background-position: right 16px center;
   padding-right: 40px;
+}
+
+/* ===== Map Section ===== */
+.map-section {
+  padding: 100px 0;
+  background-color: var(--color-bg-alt);
+}
+
+.map__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 0;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background-color: var(--color-white);
+}
+
+.map-info {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.map-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--color-primary);
+}
+
+.map-info__address {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.map-info__contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.map-info__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-primary-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.map-info__phone {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.map-wrapper {
+  width: 100%;
+  min-height: 350px;
+}
+
+.map-wrapper iframe {
+  border: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
 }
 
 /* ===== Contact ===== */
@@ -968,7 +1049,8 @@ h6 {
   }
 
   .testimonials__grid,
-  .gallery__grid {
+  .gallery__grid,
+  .map__grid {
     grid-template-columns: 1fr;
   }
 
@@ -1006,7 +1088,8 @@ h6 {
     gap: 16px;
   }
 
-  .hero__actions {
+  .hero__actions,
+  .appointment__actions {
     flex-direction: column;
   }
 
@@ -1017,6 +1100,15 @@ h6 {
 
   .appointment__form-wrapper {
     padding: 24px;
+  }
+
+  .map__grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .map-info {
+    padding: 30px 24px;
   }
 
   .section-title {
